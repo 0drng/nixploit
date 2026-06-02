@@ -1,0 +1,8 @@
+[submodule "wordlists/seclists"]
+	path = wordlists/seclists
+	url = https://github.com/danielmiessler/SecLists.git
+	shallow = true
+[submodule "wordlists/fuzzdb"]
+	path = wordlists/fuzzdb
+	url = https://github.com/fuzzdb-project/fuzzdb.git
+	shallow = true
